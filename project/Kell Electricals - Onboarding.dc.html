@@ -1,0 +1,464 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+  <link rel="stylesheet" href="_ds/classical-bfbb84f2-a90e-453e-a38b-9457c116cf60/styles.css">
+  <script src="_ds/classical-bfbb84f2-a90e-453e-a38b-9457c116cf60/_ds_bundle.js"></script>
+  <style>
+    body { margin: 0; background: #0e0d0c; }
+    .kell-app { --color-bg: #14120f; --color-surface: #1c1916; --color-text: #f5f2ec;
+      --color-divider: color-mix(in srgb, #f5f2ec 16%, transparent);
+      --color-accent: var(--color-accent-400); }
+    .kell-screen { height: 100%; display: flex; flex-direction: column; background: var(--color-bg); font-family: var(--font-body); color: var(--color-text); box-sizing: border-box; }
+    .kell-screen a { color: var(--color-accent); }
+    .kell-screen a:hover { color: var(--color-accent-300); }
+    .kell-eyebrow { font-family: var(--font-body); font-size: 11px; letter-spacing: 0.16em; text-transform: uppercase; color: color-mix(in srgb, var(--color-text) 55%, transparent); margin: 0 0 6px; }
+    .kell-otp { display: flex; gap: 10px; }
+    .kell-otp-box { width: 42px; height: 52px; border: 1px solid var(--color-divider); border-radius: var(--radius-md); display: flex; align-items: center; justify-content: center; font-family: var(--font-heading); font-size: 22px; font-weight: 600; }
+    .kell-role-card { display: flex; align-items: center; gap: 14px; padding: 18px; border: 1px solid var(--color-divider); border-radius: var(--radius-md); cursor: pointer; text-align: left; background: transparent; color: inherit; font: inherit; transition: border-color .15s, background .15s; }
+    .kell-role-card:hover { border-color: var(--color-accent); background: color-mix(in srgb, var(--color-accent) 8%, transparent); }
+    .kell-role-icon { width: 44px; height: 44px; flex: none; border-radius: 50%; border: 1px solid var(--color-accent); display: flex; align-items: center; justify-content: center; color: var(--color-accent); font-family: var(--font-heading); font-style: italic; }
+    .kell-app { position: relative; }
+    .kell-app::before { content: ""; position: fixed; inset: 0; pointer-events: none; opacity: 0.05; mix-blend-mode: overlay;
+      background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='120' height='120'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.9' numOctaves='2' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E"); }
+    .kell-note { position: relative; display: inline-block; font-family: var(--font-heading); font-style: italic; font-size: 12.5px; color: var(--color-accent); transform: rotate(-1.2deg); }
+    .kell-corner { position: absolute; font-size: 10px; letter-spacing: 0.14em; text-transform: uppercase; color: color-mix(in srgb, var(--color-text) 45%, transparent); }
+  </style>
+  <script src="./image-slot.js"></script>
+</helmet>
+
+<div class="kell-app" style="background: #0e0d0c; padding: 56px 64px; font-family: var(--font-body); color: var(--color-text);">
+
+  <div style="margin-bottom: 44px; max-width: 640px;">
+    <p class="kell-eyebrow">Kell Electricals Limited &mdash; Client &amp; Technician App</p>
+    <h1 style="margin: 0 0 14px; font-weight: 400; font-size: 48px;">Onboarding &amp; sign-in</h1>
+    <p style="font-size: 15px; opacity: 0.75; margin: 0; max-width: 560px;">A shared splash and role choice, then separate paths for clients booking work and technicians managing assigned jobs. Content is drawn from Kell Electricals' own service list and brand voice.</p>
+  </div>
+
+  <div style="display: flex; flex-wrap: wrap; gap: 44px; align-items: flex-start;">
+
+    <div>
+      <h6 style="margin: 0 0 16px; color: color-mix(in srgb, var(--color-text) 55%, transparent);">01 &mdash; Splash</h6>
+      <x-import component-from-global-scope="AndroidDevice" from="./android-frame.jsx" dark="{{ true }}" hint-size="412px,892px">
+        <div class="kell-screen" style="padding: 30px 28px; position: relative; overflow: hidden;">
+          <span class="kell-corner" style="top: 30px; left: 28px;">No. 001</span>
+          <span class="kell-corner" style="top: 30px; right: 28px;">Abuja, NG</span>
+          <div style="flex: 1; display: flex; flex-direction: column; justify-content: center; align-items: flex-start; padding-top: 20px;">
+            <img src="public/brand/icon-mark.png" alt="" style="width: 46px; margin-bottom: 22px; opacity: 0.92;" />
+            <h1 style="font-weight: 400; font-size: 34px; letter-spacing: -0.01em; margin: 0 0 6px; max-width: 260px; line-height: 1.05;">Kell<br/>Electricals</h1>
+            <div style="width: 64px; height: 1px; background: var(--color-accent); margin: 14px 0 16px;"></div>
+            <p style="font-family: var(--font-heading); font-style: italic; font-size: 19px; font-weight: 400; margin: 0 0 10px;">Engineering Trust. Powering Lives.</p>
+            <p style="font-size: 12px; opacity: 0.55; margin: 0; letter-spacing: 0.03em;">COREN &amp; NEMSA certified &middot; 15+ years in the field</p>
+          </div>
+          <div style="padding-bottom: 8px;">
+            <div style="height: 1px; background: var(--color-divider); border-radius: 2px; overflow: hidden;">
+              <div style="width: 62%; height: 100%; background: var(--color-accent);"></div>
+            </div>
+          </div>
+        </div>
+      </x-import>
+    </div>
+
+    <div>
+      <h6 style="margin: 0 0 16px; color: color-mix(in srgb, var(--color-text) 55%, transparent);">02 &mdash; Choose role</h6>
+      <x-import component-from-global-scope="AndroidDevice" from="./android-frame.jsx" dark="{{ true }}" hint-size="412px,892px">
+        <div class="kell-screen" style="padding: 36px 26px;">
+          <p class="kell-eyebrow">Kell Electricals</p>
+          <h2 style="margin: 0 0 8px; font-weight: 400;">Continue as</h2>
+          <p style="font-size: 13px; opacity: 0.65; margin: 0 0 30px;">Tell us which side of the job you're on.</p>
+
+          <div style="display: flex; flex-direction: column; gap: 14px;">
+            <button class="kell-role-card">
+              <span class="kell-role-icon">C</span>
+              <span>
+                <span style="display: block; font-family: var(--font-heading); font-weight: 600; font-size: 17px;">Client</span>
+                <span style="display: block; font-size: 12px; opacity: 0.6;">Book a service and track your technician</span>
+              </span>
+            </button>
+            <sc-if value="{{ showTechnicianEntry }}" hint-placeholder-val="{{ true }}">
+              <button class="kell-role-card">
+                <span class="kell-role-icon">T</span>
+                <span>
+                  <span style="display: block; font-family: var(--font-heading); font-weight: 600; font-size: 17px;">Field Technician</span>
+                  <span style="display: block; font-size: 12px; opacity: 0.6;">View and manage your assigned jobs</span>
+                </span>
+              </button>
+            </sc-if>
+          </div>
+
+          <div style="margin-top: auto; padding-top: 26px; text-align: center;">
+            <p style="font-size: 12px; opacity: 0.55; margin: 0 0 4px;">4.8&#9733; from 187 Google reviews</p>
+            <span style="font-size: 11px; opacity: 0.4;">RC 1852579 &middot; Abuja, Nigeria</span>
+          </div>
+        </div>
+      </x-import>
+    </div>
+
+    <div>
+      <h6 style="margin: 0 0 16px; color: color-mix(in srgb, var(--color-text) 55%, transparent);">03 &mdash; Client sign in</h6>
+      <x-import component-from-global-scope="AndroidDevice" from="./android-frame.jsx" dark="{{ true }}" hint-size="412px,892px">
+        <div class="kell-screen" style="padding: 36px 26px;">
+          <p class="kell-eyebrow">Client</p>
+          <h2 style="margin: 0 0 8px; font-weight: 400;">Sign in</h2>
+          <p style="font-size: 13px; opacity: 0.65; margin: 0 0 30px;">Use the phone number on your account.</p>
+
+          <div class="field" style="margin-bottom: 16px;">
+            <label>Phone number</label>
+            <input class="input" type="tel" placeholder="+234 8XX XXX XXXX" />
+          </div>
+
+          <sc-if value="{{ isPasswordLogin }}" hint-placeholder-val="{{ false }}">
+            <div class="field" style="margin-bottom: 20px;">
+              <label>Password</label>
+              <input class="input" type="password" placeholder="••••••••" />
+            </div>
+          </sc-if>
+          <sc-if value="{{ !isPasswordLogin }}" hint-placeholder-val="{{ true }}">
+            <p style="font-size: 12px; opacity: 0.6; margin: 0 0 20px;">We'll text a one-time code to this number.</p>
+          </sc-if>
+
+          <button class="btn btn-primary btn-block">{{ loginCta }}</button>
+
+          <div style="text-align: center; margin-top: 20px; font-size: 13px; opacity: 0.85;">
+            New to Kell Electricals? <a href="#">Create an account</a>
+          </div>
+
+          <hr class="hr" />
+          <p style="text-align: center; font-size: 12px; opacity: 0.5;">Need help? Call <a href="tel:+2348140205895">+234 814 020 5895</a></p>
+        </div>
+      </x-import>
+    </div>
+
+    <div>
+      <h6 style="margin: 0 0 16px; color: color-mix(in srgb, var(--color-text) 55%, transparent);">04 &mdash; Create account</h6>
+      <x-import component-from-global-scope="AndroidDevice" from="./android-frame.jsx" dark="{{ true }}" hint-size="412px,892px">
+        <div class="kell-screen" style="padding: 36px 26px; overflow-y: auto;">
+          <p class="kell-eyebrow">Client</p>
+          <h2 style="margin: 0 0 8px; font-weight: 400;">Create your account</h2>
+          <p style="font-size: 13px; opacity: 0.65; margin: 0 0 26px;">A few details so we can match the right technician to your job.</p>
+
+          <div style="display: flex; flex-direction: column; gap: 14px;">
+            <div class="field">
+              <label>Full name</label>
+              <input class="input" type="text" placeholder="e.g. Amaka Obi" />
+            </div>
+            <div class="field">
+              <label>Phone number</label>
+              <input class="input" type="tel" placeholder="+234 8XX XXX XXXX" />
+            </div>
+            <div class="field">
+              <label>Email (optional)</label>
+              <input class="input" type="email" placeholder="you@email.com" />
+            </div>
+            <div class="field">
+              <label>Service address</label>
+              <input class="input" type="text" placeholder="Street, district, Abuja" />
+            </div>
+          </div>
+
+          <p style="font-size: 11px; opacity: 0.5; margin: 20px 0 0;">By continuing you agree to Kell Electricals' service terms and privacy notice.</p>
+          <button class="btn btn-primary btn-block">Create account</button>
+        </div>
+      </x-import>
+    </div>
+
+    <div>
+      <h6 style="margin: 0 0 16px; color: color-mix(in srgb, var(--color-text) 55%, transparent);">05 &mdash; Verify phone</h6>
+      <x-import component-from-global-scope="AndroidDevice" from="./android-frame.jsx" dark="{{ true }}" hint-size="412px,892px">
+        <div class="kell-screen" style="padding: 36px 26px; align-items: center; text-align: center;">
+          <p class="kell-eyebrow" style="align-self: flex-start;">Verify</p>
+          <h2 style="margin: 40px 0 8px; font-weight: 400;">Enter the code</h2>
+          <p style="font-size: 13px; opacity: 0.65; margin: 0 0 32px;">Sent to +234 814 020 5895</p>
+
+          <div class="kell-otp" style="margin-bottom: 28px;">
+            <div class="kell-otp-box">4</div>
+            <div class="kell-otp-box">8</div>
+            <div class="kell-otp-box">2</div>
+            <div class="kell-otp-box" style="border-color: var(--color-accent);"></div>
+            <div class="kell-otp-box"></div>
+            <div class="kell-otp-box"></div>
+          </div>
+
+          <button class="btn btn-primary btn-block">Verify and continue</button>
+          <p style="font-size: 12px; margin-top: 20px; opacity: 0.8;">Didn't get it? <a href="#">Resend in 0:28</a></p>
+        </div>
+      </x-import>
+    </div>
+
+    <sc-if value="{{ showTechnicianEntry }}" hint-placeholder-val="{{ true }}">
+      <div>
+        <h6 style="margin: 0 0 16px; color: color-mix(in srgb, var(--color-text) 55%, transparent);">06 &mdash; Technician sign in</h6>
+        <x-import component-from-global-scope="AndroidDevice" from="./android-frame.jsx" dark="{{ true }}" hint-size="412px,892px">
+          <div class="kell-screen" style="padding: 36px 26px;">
+            <p class="kell-eyebrow">Field Technician</p>
+            <h2 style="margin: 0 0 8px; font-weight: 400;">Staff sign in</h2>
+            <p style="font-size: 13px; opacity: 0.65; margin: 0 0 30px;">Use your staff ID and PIN issued by Kell Electricals.</p>
+
+            <div class="field" style="margin-bottom: 16px;">
+              <label>Staff ID</label>
+              <input class="input" type="text" placeholder="{{ techIdLabel }}" />
+            </div>
+            <div class="field" style="margin-bottom: 26px;">
+              <label>PIN</label>
+              <input class="input" type="password" placeholder="••••" />
+            </div>
+
+            <button class="btn btn-primary btn-block">Sign in</button>
+
+            <div style="margin-top: auto; padding-top: 26px; text-align: center;">
+              <span class="tag tag-outline">Internal use only</span>
+            </div>
+          </div>
+        </x-import>
+      </div>
+    </sc-if>
+
+  </div>
+
+  <div style="margin: 60px 0 34px; max-width: 640px;">
+    <hr class="hr" />
+    <p class="kell-eyebrow" style="margin-top: 30px;">Client flow</p>
+    <h1 style="margin: 0 0 14px; font-weight: 400; font-size: 42px;">Book a service</h1>
+    <p style="font-size: 15px; opacity: 0.75; margin: 0;">From choosing a service to a confirmed technician. Assignment is automatic &mdash; the client picks a service and time, and the office matches an available technician behind the scenes.</p>
+  </div>
+
+  <div style="display: flex; flex-wrap: wrap; gap: 44px; align-items: flex-start;">
+
+    <div>
+      <h6 style="margin: 0 0 16px; color: color-mix(in srgb, var(--color-text) 55%, transparent);">07 &mdash; Home</h6>
+      <x-import component-from-global-scope="AndroidDevice" from="./android-frame.jsx" dark="{{ true }}" hint-size="412px,892px">
+        <div class="kell-screen" style="padding: 32px 24px; overflow-y: auto;">
+          <div style="display: flex; align-items: center; justify-content: space-between; margin-bottom: 26px;">
+            <div>
+              <p class="kell-eyebrow" style="margin-bottom: 2px;">Good afternoon</p>
+              <h3 style="margin: 0; font-weight: 400;">Amaka</h3>
+            </div>
+            <image-slot id="client-avatar" shape="circle" style="width: 38px; height: 38px; flex: none; border: 1px solid var(--color-accent);" placeholder="Photo"></image-slot>
+          </div>
+
+          <div class="card" style="margin-bottom: 26px; border-color: var(--color-accent);">
+            <span class="card-kicker">24/7 emergency</span>
+            <p class="card-title" style="font-size: 15px; font-weight: 400;">Sparking, burning smell, total outage?</p>
+            <a href="tel:+2348140205895" class="btn btn-primary" style="align-self: flex-start;">Call +234 814 020 5895</a>
+          </div>
+
+          <h5 style="margin: 0 0 12px; font-weight: 400;">Book a service</h5>
+          <div style="display: flex; flex-direction: column; gap: 10px; margin-bottom: 26px;">
+            <div class="card" style="flex-direction: row; align-items: center; gap: 12px; padding: 12px 14px;">
+              <span class="kell-role-icon" style="width: 34px; height: 34px; font-size: 12px;">SI</span>
+              <span style="font-size: 14px;">Solar &amp; Inverter Systems</span>
+              <span class="tag tag-accent" style="margin-left: auto;">Flagship</span>
+            </div>
+            <div class="card" style="flex-direction: row; align-items: center; gap: 12px; padding: 12px 14px;">
+              <span class="kell-role-icon" style="width: 34px; height: 34px; font-size: 12px;">PW</span>
+              <span style="font-size: 14px;">Panel Repair &amp; Upgrades</span>
+            </div>
+            <div class="card" style="flex-direction: row; align-items: center; gap: 12px; padding: 12px 14px;">
+              <span class="kell-role-icon" style="width: 34px; height: 34px; font-size: 12px;">CC</span>
+              <span style="font-size: 14px;">CCTV &amp; Surveillance</span>
+            </div>
+            <button class="btn btn-ghost" style="align-self: flex-start; padding-left: 0;">See all 17 services &rarr;</button>
+          </div>
+
+          <h5 style="margin: 0 0 12px; font-weight: 400;">Your bookings</h5>
+          <div class="card" style="flex-direction: row; align-items: center; gap: 12px; padding: 12px 14px;">
+            <span style="font-size: 13px; flex: 1;">Panel inspection &middot; Tomorrow, 10:00</span>
+            <span class="tag tag-outline">Confirmed</span>
+          </div>
+        </div>
+      </x-import>
+    </div>
+
+    <div>
+      <h6 style="margin: 0 0 16px; color: color-mix(in srgb, var(--color-text) 55%, transparent);">08 &mdash; Service detail</h6>
+      <x-import component-from-global-scope="AndroidDevice" from="./android-frame.jsx" dark="{{ true }}" hint-size="412px,892px">
+        <div class="kell-screen" style="padding: 32px 24px; overflow-y: auto;">
+          <p class="kell-eyebrow">Energy &amp; Solar</p>
+          <h2 style="margin: 0 0 10px; font-weight: 400;">Solar &amp; Inverter Systems</h2>
+          <p style="font-size: 13px; opacity: 0.7; margin: 0 0 22px;">Load-analyzed solar and hybrid inverter systems sized for Nigeria's grid reality, not a generic panel count.</p>
+
+          <h6 style="margin: 0 0 10px;">Scope</h6>
+          <ul style="margin: 0 0 26px; padding-left: 18px; font-size: 13px; opacity: 0.75; line-height: 1.7;">
+            <li>Load analysis and consumption audit</li>
+            <li>System sizing (panels, battery bank, inverter capacity)</li>
+            <li>Hybrid inverter and battery installation</li>
+            <li>Grid/solar/generator integration</li>
+            <li>Commissioning and performance testing</li>
+          </ul>
+
+          <button class="btn btn-primary btn-block">Book this service</button>
+        </div>
+      </x-import>
+    </div>
+
+    <div>
+      <h6 style="margin: 0 0 16px; color: color-mix(in srgb, var(--color-text) 55%, transparent);">09 &mdash; Schedule</h6>
+      <x-import component-from-global-scope="AndroidDevice" from="./android-frame.jsx" dark="{{ true }}" hint-size="412px,892px">
+        <div class="kell-screen" style="padding: 32px 24px; overflow-y: auto;">
+          <p class="kell-eyebrow">Solar &amp; Inverter Systems</p>
+          <h2 style="margin: 0 0 22px; font-weight: 400;">Pick a time</h2>
+
+          <div class="field" style="margin-bottom: 18px;">
+            <label>Service address</label>
+            <input class="input" type="text" value="741 Alexandria Crescent, Wuse 2" />
+          </div>
+
+          <h6 style="margin: 0 0 10px;">Date</h6>
+          <div style="display: flex; gap: 8px; margin-bottom: 20px;">
+            <div class="seg" style="flex: 1;"><label class="seg-opt" style="justify-content: center; flex: 1;">Wed 26</label></div>
+            <div class="seg" style="flex: 1; box-shadow: inset 0 0 0 1px var(--color-accent);"><label class="seg-opt" style="justify-content: center; flex: 1; color: var(--color-accent);">Thu 27</label></div>
+            <div class="seg" style="flex: 1;"><label class="seg-opt" style="justify-content: center; flex: 1;">Fri 28</label></div>
+          </div>
+
+          <h6 style="margin: 0 0 10px;">Time</h6>
+          <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 8px; margin-bottom: 26px;">
+            <div class="seg"><label class="seg-opt" style="justify-content: center; flex: 1;">9:00 &ndash; 11:00</label></div>
+            <div class="seg" style="box-shadow: inset 0 0 0 1px var(--color-accent);"><label class="seg-opt" style="justify-content: center; flex: 1; color: var(--color-accent);">11:00 &ndash; 13:00</label></div>
+            <div class="seg"><label class="seg-opt" style="justify-content: center; flex: 1;">14:00 &ndash; 16:00</label></div>
+            <div class="seg"><label class="seg-opt" style="justify-content: center; flex: 1;">16:00 &ndash; 18:00</label></div>
+          </div>
+
+          <div class="field" style="margin-bottom: 10px;">
+            <label>Notes for the technician (optional)</label>
+            <textarea class="input" rows="2" placeholder="Gate code, parking, access notes&hellip;"></textarea>
+          </div>
+          <p class="kell-note" style="margin: 0 0 24px;">&mdash; goes straight to dispatch, not just the technician</p>
+
+          <button class="btn btn-primary btn-block">Confirm booking</button>
+        </div>
+      </x-import>
+    </div>
+
+    <div>
+      <h6 style="margin: 0 0 16px; color: color-mix(in srgb, var(--color-text) 55%, transparent);">10 &mdash; Confirmed</h6>
+      <x-import component-from-global-scope="AndroidDevice" from="./android-frame.jsx" dark="{{ true }}" hint-size="412px,892px">
+        <div class="kell-screen" style="padding: 32px 24px; align-items: center; text-align: center;">
+          <div style="width: 56px; height: 56px; border-radius: 50%; border: 1px solid var(--color-accent); display: flex; align-items: center; justify-content: center; margin: 40px 0 22px; color: var(--color-accent); font-family: var(--font-heading); font-size: 26px;">&#10003;</div>
+          <h2 style="margin: 0 0 8px; font-weight: 400;">Booking confirmed</h2>
+          <p style="font-size: 13px; opacity: 0.65; margin: 0 0 28px;">Solar &amp; Inverter Systems &middot; Thu 27, 11:00&ndash;13:00</p>
+
+          <div class="card" style="width: 100%; text-align: left; margin-bottom: 26px;">
+            <span class="card-kicker">Your technician</span>
+            <div style="display: flex; align-items: center; gap: 12px; margin-top: 4px;">
+              <image-slot id="tech-avatar" shape="circle" style="width: 44px; height: 44px; flex: none; border: 1px solid var(--color-divider);" placeholder="Photo"></image-slot>
+              <div>
+                <p class="card-title" style="font-size: 15px; margin: 0; font-weight: 400;">Chinedu Okafor</p>
+                <p style="font-size: 12px; opacity: 0.6; margin: 2px 0 0;">Solar &amp; Power Systems &middot; 6 yrs</p>
+              </div>
+            </div>
+          </div>
+
+          <button class="btn btn-primary btn-block">View booking</button>
+          <button class="btn btn-ghost" style="margin-top: 8px;">Back to home</button>
+        </div>
+      </x-import>
+    </div>
+
+  </div>
+
+  <div style="margin: 60px 0 34px; max-width: 640px;">
+    <hr class="hr" />
+    <p class="kell-eyebrow" style="margin-top: 30px;">Technician flow</p>
+    <h1 style="margin: 0 0 14px; font-weight: 400; font-size: 42px;">Manage assigned jobs</h1>
+    <p style="font-size: 15px; opacity: 0.75; margin: 0;">Technicians don't self-assign &mdash; jobs land on their schedule once the office matches them, and they work the queue from here.</p>
+  </div>
+
+  <div style="display: flex; flex-wrap: wrap; gap: 44px; align-items: flex-start;">
+
+    <div>
+      <h6 style="margin: 0 0 16px; color: color-mix(in srgb, var(--color-text) 55%, transparent);">11 &mdash; Job queue</h6>
+      <x-import component-from-global-scope="AndroidDevice" from="./android-frame.jsx" dark="{{ true }}" hint-size="412px,892px">
+        <div class="kell-screen" style="padding: 32px 24px; overflow-y: auto;">
+          <p class="kell-eyebrow">Chinedu Okafor &middot; Staff ID KE-1042</p>
+          <h2 style="margin: 0 0 22px; font-weight: 400;">Today's jobs</h2>
+
+          <div style="display: flex; flex-direction: column; gap: 12px;">
+            <div class="card" style="border-color: var(--color-accent);">
+              <span class="card-kicker">11:00 &ndash; 13:00 &middot; New</span>
+              <p class="card-title" style="font-size: 15px; font-weight: 400;">Solar &amp; Inverter Systems</p>
+              <p class="card-body">Amaka Obi &middot; 741 Alexandria Crescent, Wuse 2</p>
+              <div style="display: flex; gap: 8px; margin-top: 4px;">
+                <button class="btn btn-primary" style="flex: 1;">Accept</button>
+                <button class="btn btn-secondary" style="flex: 1;">Details</button>
+              </div>
+            </div>
+            <div class="card">
+              <span class="card-kicker">14:30 &ndash; 15:30</span>
+              <p class="card-title" style="font-size: 15px; font-weight: 400;">Fault Finding &amp; Diagnostics</p>
+              <p class="card-body">Musa Bello &middot; Gwarinpa</p>
+              <span class="tag tag-outline" style="align-self: flex-start;">Accepted</span>
+            </div>
+            <div class="card">
+              <span class="card-kicker">Tomorrow, 09:00</span>
+              <p class="card-title" style="font-size: 15px; font-weight: 400;">Preventive Maintenance</p>
+              <p class="card-body">Guzape Estate &middot; Contract site</p>
+              <span class="tag tag-outline" style="align-self: flex-start;">Accepted</span>
+            </div>
+          </div>
+        </div>
+      </x-import>
+    </div>
+
+    <div>
+      <h6 style="margin: 0 0 16px; color: color-mix(in srgb, var(--color-text) 55%, transparent);">12 &mdash; Job detail</h6>
+      <x-import component-from-global-scope="AndroidDevice" from="./android-frame.jsx" dark="{{ true }}" hint-size="412px,892px">
+        <div class="kell-screen" style="padding: 32px 24px; overflow-y: auto;">
+          <p class="kell-eyebrow">New assignment</p>
+          <h2 style="margin: 0 0 6px; font-weight: 400;">Solar &amp; Inverter Systems</h2>
+          <p style="font-size: 13px; opacity: 0.65; margin: 0 0 10px;">Thu 27 &middot; 11:00&ndash;13:00</p>
+          <p class="kell-note" style="margin: 0 0 22px;">Logged by dispatch, 09:14</p>
+
+          <div style="display: flex; flex-direction: column; gap: 14px; margin-bottom: 26px;">
+            <div>
+              <p class="kell-eyebrow" style="margin-bottom: 4px;">Client</p>
+              <p style="margin: 0; font-size: 14px;">Amaka Obi &middot; <a href="tel:+234">+234 803 &middot;&middot;&middot; &middot;&middot;&middot;&middot;</a></p>
+            </div>
+            <div>
+              <p class="kell-eyebrow" style="margin-bottom: 4px;">Address</p>
+              <p style="margin: 0; font-size: 14px;">741 Alexandria Crescent, Wuse 2, Abuja</p>
+            </div>
+            <div>
+              <p class="kell-eyebrow" style="margin-bottom: 4px;">Client notes</p>
+              <p style="margin: 0; font-size: 14px; opacity: 0.75;">Gate code is 4471. Park by the side entrance.</p>
+            </div>
+            <div>
+              <p class="kell-eyebrow" style="margin-bottom: 4px;">Scope from office</p>
+              <p style="margin: 0; font-size: 14px; opacity: 0.75;">Load analysis + hybrid inverter sizing consult. Bring clamp meter and thermal camera.</p>
+            </div>
+          </div>
+
+          <button class="btn btn-primary btn-block">Accept job</button>
+          <button class="btn btn-secondary btn-block">Decline &amp; return to queue</button>
+        </div>
+      </x-import>
+    </div>
+
+  </div>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props="{
+  &quot;loginMethod&quot;: { &quot;editor&quot;: &quot;enum&quot;, &quot;default&quot;: &quot;otp&quot;, &quot;options&quot;: [&quot;otp&quot;, &quot;password&quot;], &quot;tsType&quot;: &quot;string&quot;, &quot;section&quot;: &quot;Client sign-in&quot; },
+  &quot;showTechnicianEntry&quot;: { &quot;editor&quot;: &quot;boolean&quot;, &quot;default&quot;: true, &quot;tsType&quot;: &quot;boolean&quot;, &quot;section&quot;: &quot;Technician access&quot; },
+  &quot;techIdLabel&quot;: { &quot;editor&quot;: &quot;text&quot;, &quot;default&quot;: &quot;e.g. KE-1042&quot;, &quot;tsType&quot;: &quot;string&quot;, &quot;section&quot;: &quot;Technician access&quot; }
+}">
+class Component extends DCLogic {
+  renderVals() {
+    const loginMethod = this.props.loginMethod ?? 'otp';
+    const isPasswordLogin = loginMethod === 'password';
+    return {
+      showTechnicianEntry: this.props.showTechnicianEntry ?? true,
+      isPasswordLogin,
+      loginCta: isPasswordLogin ? 'Sign in' : 'Send code',
+      techIdLabel: this.props.techIdLabel ?? 'e.g. KE-1042',
+    };
+  }
+}
+</script>
+</body>
+</html>
